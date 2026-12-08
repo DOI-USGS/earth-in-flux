@@ -110,7 +110,7 @@
             <figure id="logo-container">
               <img
                 :src="getImageURL(pageText.logo)"
-                alt="Logo for Findex project"
+                alt="Logo for InFindex project"
                 class="logo"
               >
             </figure>

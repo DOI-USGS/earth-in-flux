@@ -4,7 +4,7 @@ export default {
         //vizRoutes will direct to appropriate subpage
         {
             title: 'Threats to inland fisheries',
-            project: 'Findex',
+            project: 'InFindex',
             vizKey: 'FindexThreatDefinitions',
             vizRoute: 'inland-fish-threats',
             img_src: 'inland_fisheries_thumbnail.webp',
@@ -13,7 +13,7 @@ export default {
             description: 'Inland fisheries face many threats.'
         },{
             title: 'Inland fisheries are threatened',
-            project: 'Findex',
+            project: 'InFindex',
             vizKey: 'FindexThreatSankey',
             vizRoute: 'inland-fish-total-threats',
             img_src: 'findex_sankey_thumbnail.webp',
@@ -33,7 +33,7 @@ export default {
         },
         {
             title: 'A global view of threats',
-            project: 'Findex',
+            project: 'InFindex',
             vizKey: 'FindexGlobalThreats',
             vizRoute: 'inland-fish-global-threats',
             img_src: 'threat_by_basin_thumbnail.webp',

@@ -22,10 +22,10 @@ export default {
     },
     projects: {
         // keys must match project routes (with '-' replaced with '')
-        findex: {
-            title: "Findex",
+        infindex: {
+            title: "InFindex",
             fullTitle: "Inland Fisheries Threat Index",
-            logo: "Findex_Logo.png",
+            logo: "InFindex_Logo.png",
             motivation: {
                 paragraph1: "Global freshwater biodiversity is declining rapidly. Although rivers, lakes, and other inland waters make up less than 0.01% of Earth's available surface water, they support 51% of all fish species. Inland fisheries also provide food for billions of people and support the livelihoods of millions worldwide.",
                 paragraph2: "Despite their importance, inland fishes are some of the most threatened taxa on the planet. Changes to rivers and water flows, damage to streamside habitats, invasive species, climate change, and other pressures have put about one-third of inland fish species at risk of extinction. Yet it is difficult to consistently monitor and asses inland fisheries around the world because they are widely dispersed and often poorly represented in formal markets and data systems.",
@@ -551,7 +551,7 @@ export default {
         },
         FindexGlobalThreats: {
             heading1:"What are the top threats to inland fisheries?",
-            paragraph1: `While threats related to habitat are the <a href='/${viteAppAssetURl}/earth-in-flux/findex/inland-fish-total-threats' target='_blank'>overall highest threat</a> to inland fisheries worldwide, the top threat for each river basin varies globally. The map below shows the top threat to inland fisheries in each river basin.`,
+            paragraph1: `While threats related to habitat are the <a href='/${viteAppAssetURl}/earth-in-flux/infindex/inland-fish-total-threats' target='_blank'>overall highest threat</a> to inland fisheries worldwide, the top threat for each river basin varies globally. The map below shows the top threat to inland fisheries in each river basin.`,
             mapData: {
                 habitat: {
                     visible: true,

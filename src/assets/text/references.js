@@ -232,7 +232,7 @@ export default {
       doi: "https://doi.org/10.1111/faf.12688"
     }
   ],
-  findex: [
+  infindex: [
     {
       reference: "Reference 1.",
       num: "1",
