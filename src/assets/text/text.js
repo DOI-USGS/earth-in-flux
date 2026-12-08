@@ -24,7 +24,7 @@ export default {
         // keys must match project routes (with '-' replaced with '')
         findex: {
             title: "Findex",
-            fullTitle: "Inland Fisheries Threat Index Project",
+            fullTitle: "Inland Fisheries Threat Index",
             logo: "Findex_Logo.png",
             motivation: {
                 paragraph1: "Global freshwater biodiversity is declining rapidly. Although rivers, lakes, and other inland waters make up less than 0.01% of Earth's available surface water, they support 51% of all fish species. Inland fisheries also provide food for billions of people and support the livelihoods of millions worldwide.",
